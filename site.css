@@ -508,7 +508,7 @@ a.shot:hover img, .video:hover .shot img { transform: scale(1.025); }
   --ink: #f4f7f5; --paper: #0a2e34; --teal: #9ad8c6; --soft: #a9c4bd; --rule: rgb(244 247 245 / 0.22);
   background: #0a2e34; color: #f4f7f5;
 }
-.top--dark .nav a:hover, .slide p a:hover, .slide .reach__links a:hover, .slide .lede a:hover, .slide .cta:hover { color: #0a2e34; }
+.top--dark .nav a:hover, .slide p a:hover, .slide .reach__links a:hover, .slide .cta:hover { color: #0a2e34; }
 .slide .reach a.cta--main:hover { background-color: var(--mint); }
 .slide__inner { flex: 1; display: flex; flex-direction: column; }
 .slide__main { margin-block: auto; padding-block: clamp(2rem, 6vh, 4rem); }
@@ -525,9 +525,24 @@ a.shot:hover img, .video:hover .shot img { transform: scale(1.025); }
   .slide .reach__links { justify-content: flex-start; }
 }
 .slide .lede a { color: var(--mint); background-size: 100% 0.07em; background-position: 0 92%; }
-.slide .lede a:hover { background-size: 100% 100%; }
+.slide .lede a:hover { background-size: 100% 0.14em; color: #f4f7f5; }
 .slide .reach__links a, .slide p a, .top--dark .nav a:hover { background-size: 100% 0.1em; }
 .slide .reach__links a:hover, .slide p a:hover { background-size: 100% 100%; }
 .top--dark .nav a:hover { color: var(--mint); }
 .slide__sub { margin-top: clamp(1.5rem, 4vh, 2.5rem); }
 .slide .lede { color: #f4f7f5; }
+
+/* Centred title slide: the whole group sits in the middle of the first screen. */
+.slide__inner { justify-content: center; align-items: center; text-align: center; }
+.slide__main { margin-block: 0; padding-block: 0; }
+.slide .lede { margin-inline: auto; max-width: 15em; }
+.slide__sub { margin-inline: auto; }
+.slide__foot { flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; margin-top: clamp(2rem, 5vh, 3.5rem); padding-top: 0; border-top: 0; }
+.slide .who { text-align: left; }
+.slide .reach { justify-items: center; }
+.slide .reach__links { justify-content: center; }
+@media (max-width: 720px) {
+  .slide__foot { align-items: center; }
+  .slide .reach { justify-items: center; }
+  .slide .reach__links { justify-content: center; }
+}
