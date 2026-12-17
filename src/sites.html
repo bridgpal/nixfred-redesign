@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>All sites | Fred Nix</title>
+  <meta name="description" content="Fred Nix builds AI agents, runs local models on his own hardware and open sources the tools: nixfredOS, Blip, Infomarchy and more. Open to solutions engineer and developer relations roles.">
+  <meta name="theme-color" content="#f4f7f5">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://nixfred.com/sites/">
+  <meta property="og:title" content="Fred Nix | AI builder in Atlanta">
+  <meta property="og:description" content="AI agents, local models and open source tools by Fred Nix. Open to solutions engineer and developer relations roles.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nixfred.com/">
+  <meta property="og:image" content="https://nixfred-redesign.netlify.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fred Nix: I build AI agents, run the models on my own hardware and give the tools away. Open to solutions engineer and developer relations roles.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://nixfred-redesign.netlify.app/assets/og.png">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="me" href="https://github.com/nixfred">
+  <link rel="me" href="https://x.com/nixfred">
+  <link rel="me" href="https://www.youtube.com/@nixfred">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://nixfred.com/#fred-nix",
+    "name": "Fred Nix",
+    "alternateName": ["Fred W. Nix Jr.", "nixfred"],
+    "url": "https://nixfred.com/",
+    "image": "https://nixfred-redesign.netlify.app/assets/og.png",
+    "jobTitle": "AI builder",
+    "description": "Fred Nix is an AI builder in Atlanta, Georgia: Larry, nixfredOS, Blip, Infomarchy and the Omarchy community.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Atlanta", "addressRegion": "GA", "addressCountry": "US" },
+    "knowsAbout": ["AI infrastructure", "Claude Code", "Omarchy Linux", "Local LLMs", "Nutanix"],
+    "sameAs": ["https://github.com/nixfred", "https://x.com/nixfred", "https://www.youtube.com/@nixfred"]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,500;0,700;1,400&family=Besley:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#index">Skip to content</a>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="../" aria-label="nixfred, home"><img src="../assets/nixfred-logo.svg#svgView(viewBox(150,170,330,370))" width="34" height="38" alt=""><span>nixfred</span></a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="../#work">Work</a></li>
+          <li><a href="../#open-source">Open source</a></li>
+          <li><a href="../#voices">What people say</a></li>
+          <li><a href="../#community">Community</a></li>
+          <li><a href="https://nixfred.com/resume/">Resume</a></li>
+          <li><a href="./" aria-current="page">All sites</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- The index -->
+    <section class="section section--index page-head" id="index" aria-labelledby="index-h">
+      <div class="wrap">
+        <header class="section__head section__head--index">
+          <div>
+            <h1 id="index-h" class="page-title">All {{COUNT}} live sites</h1>
+            <p class="section__lede">{{COUNT}} live sites. Everything I publish, grouped the way I think about it: flagships, labs, security, field guides, signal and the personal stuff.</p>
+          </div>
+          <div class="finder" hidden>
+            <label for="q">Search the index</label>
+            <input id="q" type="search" placeholder="Title, topic or domain" autocomplete="off" spellcheck="false">
+          </div>
+        </header>
+        <div class="filters" role="group" aria-label="Filter by section" hidden>
+          <button type="button" aria-pressed="true" data-section="all">All <span class="num">{{COUNT}}</span></button>
+{{FILTERS}}
+        </div>
+        <p class="status" role="status" aria-live="polite" hidden></p>
+{{DIRECTORY}}
+        <p class="index__more">
+          <a href="https://nixfred.com/v8/">Everything else: experiments, old projects, my setup</a>
+          <a href="https://nixfred.com/sites.json">Site registry (JSON)</a>
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <a class="foot__brand" href="../" aria-label="nixfred, home"><img src="../assets/nixfred-logo.svg" width="124" height="48" alt=""></a>
+      <p>Fred Nix · Atlanta, GA</p>
+      <ul class="foot__links">
+        <li><a href="https://nixfred.com/resume/">Resume</a></li>
+        <li><a href="https://calendly.com/nixfred">Book a call</a></li>
+        <li><a href="mailto:frednix@gmail.com">frednix@gmail.com</a></li>
+        <li><a href="https://github.com/nixfred">GitHub</a></li>
+        <li><a href="https://x.com/nixfred">X</a></li>
+        <li><a href="https://www.linkedin.com/in/frednix/">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script>
+  (() => {
+    const finder = document.querySelector('.finder');
+    const filters = document.querySelector('.filters');
+    if (!finder || !filters) return;
+    finder.hidden = false; filters.hidden = false;
+    const input = document.getElementById('q');
+    const rows = [...document.querySelectorAll('.site')];
+    const groups = [...document.querySelectorAll('.group')];
+    const status = document.querySelector('.status');
+    const total = rows.length;
+    let section = 'all';
+    const apply = () => {
+      const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      rows.forEach((r) => {
+        const ok = (section === 'all' || r.dataset.section === section) && words.every((w) => r.dataset.text.includes(w));
+        r.hidden = !ok; if (ok) shown++;
+      });
+      groups.forEach((g) => { g.hidden = !g.querySelector('.site:not([hidden])'); });
+      status.hidden = shown === total;
+      status.textContent = shown ? `Showing ${shown} of ${total} sites.` : 'No sites match that search.';
+    };
+    input.addEventListener('input', apply);
+    filters.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      section = b.dataset.section;
+      filters.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      apply();
+    });
+  })();
+  </script>
+</body>
+</html>
