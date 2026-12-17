@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Fred Nix | AI builder in Atlanta</title>
+  <title>Fred Nix | AI projects and open source</title>
   <meta name="description" content="Fred Nix builds AI agents, runs local models on his own hardware and open sources the tools: nixfredOS, Blip, Infomarchy and more. Open to new roles in AI.">
   <meta name="theme-color" content="#0a2e34">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://nixfred.com/">
-  <meta property="og:title" content="Fred Nix | AI builder in Atlanta">
+  <meta property="og:title" content="Fred Nix | AI projects and open source">
   <meta property="og:description" content="AI agents, local models and open source tools by Fred Nix. Open to new roles in AI.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nixfred.com/">
@@ -33,8 +33,7 @@
     "alternateName": ["Fred W. Nix Jr.", "nixfred"],
     "url": "https://nixfred.com/",
     "image": "https://nixfred-redesign.netlify.app/assets/og.png",
-    "jobTitle": "AI builder",
-    "description": "Fred Nix is an AI builder in Atlanta, Georgia: Larry, nixfredOS, Blip, Infomarchy and the Omarchy community.",
+    "description": "Fred Nix builds AI agents and open source tools in Atlanta, Georgia.",
     "address": { "@type": "PostalAddress", "addressLocality": "Atlanta", "addressRegion": "GA", "addressCountry": "US" },
     "knowsAbout": ["AI infrastructure", "Claude Code", "Omarchy Linux", "Local LLMs", "Nutanix"],
     "sameAs": ["https://github.com/nixfred", "https://x.com/nixfred", "https://www.youtube.com/@nixfred"]
@@ -69,14 +68,14 @@
       <div class="wrap slide__inner">
         <div class="slide__main">
           <p class="lede">I build <a href="#factory">AI agents</a>, run the models on <a href="#local">my own hardware</a> and <a href="#open-source">give the tools away</a>.</p>
-          <p class="slide__sub">Thirty years in enterprise infrastructure. Today I run a software factory: Larry, my AI engineer, and a fleet of agents that share one memory.</p>
+          <p class="slide__sub">After thirty years in enterprise infrastructure, I direct Larry and a team of AI agents.</p>
         </div>
         <div class="slide__foot">
           <div class="who">
             <img class="who__face" src="assets/fred-avatar.webp" width="72" height="72" alt="Portrait of Fred Nix">
             <div>
               <h1 id="name">Fred Nix</h1>
-              <p class="who__role">AI builder in Atlanta, GA</p>
+              <p class="who__role">Atlanta, GA</p>
               <p class="who__open">Open to new roles in AI</p>
             </div>
           </div>
@@ -98,11 +97,11 @@
       <div class="wrap">
         <header class="split-head">
           <h2 id="work-h">Work</h2>
-          <p class="split-head__lede">Four areas of AI work, from the agents down to the hardware they run on. Each project names the skill underneath it.</p>
+          <p class="split-head__lede">I build AI systems from the hardware up.</p>
         </header>
         <nav class="threads-nav" aria-label="Themes">
-          <a href="#factory"><span class="num">01</span> A software factory</a>
-          <a href="#ai"><span class="num">02</span> Tools for AI builders</a>
+          <a href="#factory"><span class="num">01</span> Agents</a>
+          <a href="#ai"><span class="num">02</span> AI tools</a>
           <a href="#local"><span class="num">03</span> Local models</a>
           <a href="#infra"><span class="num">04</span> Infrastructure</a>
         </nav>
@@ -111,22 +110,19 @@
         <section class="thread" id="factory" aria-labelledby="t1">
           <header class="thread__head">
             <p class="thread__num num" aria-hidden="true">01</p>
-            <h3 id="t1">Agents that ship real work</h3>
-            <p class="thread__lede">I direct. The agents write, test and ship. They remember what we decided and show proof before they say done.</p>
+            <h3 id="t1">Coding agents</h3>
+            <p class="thread__lede">My agents write, test and ship code.</p>
           </header>
 
           <article class="lead">
             <a class="shot lead__shot" href="https://nixfredos.com/"><img src="assets/media/nixfredos.webp" width="840" height="525" alt="nixfredos.com home page: An AI teammate that remembers you" loading="lazy"></a>
             <div class="lead__body">
               <h4>nixfredOS</h4>
-              <p class="tag">The open source machinery behind Larry</p>
-              <p class="lead__text">Coding agents forget your stack, your preferences and what you decided the moment a session ends. nixfredOS sits around the agent and does the remembering, so mistakes turn into rules that stick.</p>
+              <p class="tag">Open source</p>
+              <p class="lead__text">nixfredOS helps coding agents remember your decisions across sessions.</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Long-term memory and guardrails for AI coding agents: hybrid search over past sessions, policy checks before every tool call, and an audit trail in Git</dd></div>
-                <div><dt>Memory</dt><dd>Keyword plus vector recall in one local SQLite file</dd></div>
-                <div><dt>Laws</dt><dd>Short rules that load every turn and survive compaction</dd></div>
-                <div><dt>Hooks</dt><dd>Guards that catch secrets, block pushes to the wrong repo and refuse “done” without proof</dd></div>
-                <div><dt>License</dt><dd>MIT, for macOS and Linux. One paste to install</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Keyword and vector search in SQLite</dd></div>
+                <div><dt>Hooks</dt><dd>Block pushes to the wrong repo</dd></div>
               </dl>
             </div>
           </article>
@@ -134,14 +130,13 @@
           <article class="entry">
             <div class="entry__head">
               <h4>Larry and the fleet</h4>
-              <p class="tag">My software factory</p>
+              <p class="tag">More than 70 agents</p>
             </div>
             <div class="entry__body">
-              <p>Larry is my AI engineer, on every host in the lab. Helper agents write task cards; Larry builds each card, commits it and ships it. More than 70 named agents each have one job, from security scans to backups to the overnight newspaper, and they all share one memory.</p>
+              <p>Helper agents write task cards. Larry, my AI engineer, turns them into code.</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Multi-agent orchestration: many single-purpose agents, one shared memory, and a lead agent that turns task cards into shipped code</dd></div>
-                <div><dt>Shipped</dt><dd>Infomarchy, credited to Fred Nix and Larry, and SIGKILL, a Godot 4 shooter where I direct and Larry writes the code</dd></div>
-                <div><dt>Portable</dt><dd>In v7, Larry moved from Anthropic models to Google’s, with the same memory files</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Shared memory across agents</dd></div>
+                <div><dt>Shipped</dt><dd>Infomarchy and SIGKILL</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://larry.nixfred.com/">larry.nixfred.com</a></dd></div>
               </dl>
               <figure class="quote">
@@ -166,20 +161,18 @@
         <section class="thread" id="ai" aria-labelledby="t2">
           <header class="thread__head">
             <p class="thread__num num" aria-hidden="true">02</p>
-            <h3 id="t2">Tools for people building with AI</h3>
-            <p class="thread__lede">Products, instruments and plugins for teams that run agents every day.</p>
+            <h3 id="t2">AI tools</h3>
+            <p class="thread__lede">These tools help teams test and review AI work.</p>
           </header>
 
           <article class="lead">
             <a class="shot lead__shot" href="https://cognition-mesh.com/"><img src="assets/projects/cognition-mesh.webp" width="1000" height="625" alt="Cognition Mesh website home page" loading="lazy"></a>
             <div class="lead__body">
               <h4>Cognition Mesh</h4>
-              <p class="tag">Governance for AI work</p>
-              <p class="lead__text">Governs the work your AI does, from assignment to accepted result. Each task gets an owner and a scope, a review by a different AI and a person’s sign-off where it matters. The result keeps a history you can verify.</p>
+              <p class="tag">AI task review</p>
+              <p class="lead__text">Each task has an owner. A second AI reviews the work.</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Governance for AI work: ownership, independent review, human approval and a verifiable record, across model vendors</dd></div>
-                <div><dt>Works with</dt><dd>The AI vendors you choose, in your own environment</dd></div>
-                <div><dt>My role</dt><dd>I help build and sell it with a small team</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Human approval and verifiable records</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://cognition-mesh.com/">cognition-mesh.com</a></dd></div>
               </dl>
             </div>
@@ -188,14 +181,13 @@
           <article class="entry">
             <div class="entry__head">
               <h4>AI Systems Workbench</h4>
-              <p class="tag">Fourteen instruments</p>
+              <p class="tag">Fourteen browser tools</p>
             </div>
             <div class="entry__body">
-              <p>Small, sharp tools for the parts of AI system work that are easy to get wrong: a prompt lab, a context packer, a retrieval lab, an evaluation workbench, an agent designer, a permission planner and a drift monitor.</p>
+              <p>Test prompts, tune retrieval and plan agent permissions.</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>The working parts of reliable AI: prompt testing, context budgeting, retrieval tuning, evaluation design, least-privilege agent permissions and drift detection</dd></div>
-                <div><dt>Privacy</dt><dd>Runs in your browser. What you type stays on your device</dd></div>
-                <div><dt>Sign-up</dt><dd>None, and no API key for the core tools</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Context budgeting and drift detection</dd></div>
+                <div><dt>Privacy</dt><dd>Input stays on your device.</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://tools.nixfred.com/">tools.nixfred.com</a></dd></div>
               </dl>
             </div>
@@ -203,14 +195,14 @@
           </article>
 
           <div class="repos">
-            <h4 class="related__h">Open source for agent users</h4>
+            <h4 class="related__h">Agent tools</h4>
             <table>
               <thead><tr><th scope="col">Repo</th><th scope="col">What it does</th><th scope="col">Underneath</th><th scope="col">Stack</th><th scope="col">Stars</th></tr></thead>
               <tbody>
-                <tr><th scope="row"><a href="https://github.com/nixfred/claude-on-mac">claude-on-mac</a></th><td>Lets Claude Code read and act in Messages, Mail, Calendar, Contacts, Notes and Reminders, asking before every send</td><td class="under">Agent tool use with consent</td><td>Python</td><td class="num">20</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/shepr">shepr</a></th><td>Answer your AI agents from your phone. Every reply is previewed and confirmed; nothing is approved automatically</td><td class="under">Human-in-the-loop approval</td><td>Python</td><td class="num">17</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/burnbar">burnbar</a></th><td>Shows token use and spend across Claude, Codex, Grok, Antigravity and local GPUs</td><td class="under">LLM cost telemetry</td><td>Python</td><td class="num">13</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/how.nixfred.com-public">how.nixfred.com</a></th><td>A build-your-own-AI guide with its own MCP server and a help chat</td><td class="under">MCP server</td><td>HTML</td><td class="num">1</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/claude-on-mac">claude-on-mac</a></th><td>Lets Claude Code use Mac apps</td><td class="under">Approval before sending</td><td>Python</td><td class="num">20</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/shepr">shepr</a></th><td>Reply to agents by phone</td><td class="under">Manual approval</td><td>Python</td><td class="num">17</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/burnbar">burnbar</a></th><td>Tracks token use and spending</td><td class="under">LLM usage monitoring</td><td>Python</td><td class="num">13</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/how.nixfred.com-public">how.nixfred.com</a></th><td>Guide to building an AI assistant</td><td class="under">MCP server</td><td>HTML</td><td class="num">1</td></tr>
               </tbody>
             </table>
           </div>
@@ -220,20 +212,18 @@
         <section class="thread" id="local" aria-labelledby="t3">
           <header class="thread__head">
             <p class="thread__num num" aria-hidden="true">03</p>
-            <h3 id="t3">Models on my own metal</h3>
-            <p class="thread__lede">No rented GPUs and no per-token bill. Local models do real work here, around the clock.</p>
+            <h3 id="t3">Local models</h3>
+            <p class="thread__lede">I run models on my own hardware around the clock.</p>
           </header>
 
           <article class="lab">
             <a class="shot lab__shot" href="https://nixfred.cloud/"><img src="assets/projects/nixnet.webp" width="1000" height="625" alt="nixfred.cloud: private AI, from the rack to production" loading="lazy"></a>
             <div class="lab__body">
               <h4>hex</h4>
-              <p class="tag">One desktop-sized AI box</p>
+              <p class="tag">Desktop AI box, 128GB unified memory</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Running LLMs in-house: sizing the hardware, choosing and benchmarking models, and serving them behind a standard OpenAI-compatible API</dd></div>
-                <div><dt>Hardware</dt><dd>Minisforum MS-S1 MAX: Ryzen AI MAX+ 395, 128GB unified memory, a GPU that can address 80 GiB</dd></div>
-                <div><dt>Models</dt><dd>40+ local models, each with measured tokens per second</dd></div>
-                <div><dt>Serving</dt><dd>Ollama, Open WebUI, ComfyUI and an OpenAI-compatible API, over Tailscale</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Serving models with Ollama</dd></div>
+                <div><dt>Benchmarks</dt><dd>40+ models measured in tokens per second</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://nixfred.cloud/">nixfred.cloud</a></dd></div>
               </dl>
             </div>
@@ -242,14 +232,12 @@
           <article class="entry">
             <div class="entry__head">
               <h4>NIX/FM</h4>
-              <p class="tag">Talk radio, all local AI</p>
+              <p class="tag">24/7 talk radio</p>
             </div>
             <div class="entry__body">
-              <p>A 24/7 radio station. The hosts, voices and segments are all generated on hex, with no cloud APIs.</p>
+              <p>Local models on hex generate the scripts and voices.</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>A generative media pipeline, from script to synthetic voices to a live stream, running around the clock on local models only</dd></div>
-                <div><dt>Runs on</dt><dd>hex, in its own VM</dd></div>
-                <div><dt>Cloud APIs</dt><dd>None</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Speech synthesis and live streaming</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://radio.nixfred.com/">radio.nixfred.com</a></dd></div>
               </dl>
               <p class="meta"><a class="live" href="https://radio.nixfred.com/">Listen live</a></p>
@@ -258,14 +246,14 @@
           </article>
 
           <div class="repos">
-            <h4 class="related__h">Open source for local AI</h4>
+            <h4 class="related__h">Local AI tools</h4>
             <table>
               <thead><tr><th scope="col">Repo</th><th scope="col">What it does</th><th scope="col">Underneath</th><th scope="col">Stack</th><th scope="col">Stars</th></tr></thead>
               <tbody>
-                <tr><th scope="row"><a href="https://github.com/nixfred/omavoice">omavoice</a></th><td>A voice recorder that transcribes as you speak, on your own machine</td><td class="under">Local speech-to-text</td><td>Python</td><td class="num">14</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/ghostdrive">ghostdrive</a></th><td>An offline AI assistant that runs from a USB stick</td><td class="under">Portable local inference</td><td>Shell</td><td class="num">3</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/llm-library">llm-library</a></th><td>Find verified models on Hugging Face and install them to an Ollama server in one click</td><td class="under">Model management</td><td>TypeScript</td><td class="num">0</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/ramblr">ramblr</a></th><td>Private, always-on room transcription with speaker labels, on an Intel NPU</td><td class="under">Edge AI on an NPU</td><td>Python</td><td class="num">0</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/omavoice">omavoice</a></th><td>Transcribes as you speak</td><td class="under">Local speech-to-text</td><td>Python</td><td class="num">14</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/ghostdrive">ghostdrive</a></th><td>Runs offline AI from USB</td><td class="under">Portable local inference</td><td>Shell</td><td class="num">3</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/llm-library">llm-library</a></th><td>Installs Hugging Face models in Ollama</td><td class="under">Model management</td><td>TypeScript</td><td class="num">0</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/ramblr">ramblr</a></th><td>Labels speakers in transcripts</td><td class="under">Intel NPU inference</td><td>Python</td><td class="num">0</td></tr>
               </tbody>
             </table>
           </div>
@@ -275,32 +263,31 @@
         <section class="thread" id="infra" aria-labelledby="t4">
           <header class="thread__head">
             <p class="thread__num num" aria-hidden="true">04</p>
-            <h3 id="t4">The infrastructure under it</h3>
-            <p class="thread__lede">I pick the silicon, carve it up, wire the network, watch every metric and back it all up. The same class of box I size for clients.</p>
+            <h3 id="t4">Infrastructure</h3>
+            <p class="thread__lede">I monitor and back up my lab.</p>
           </header>
 
           <article class="lab">
             <a class="shot lab__shot" href="https://graf.nixnet.dev/"><img src="assets/projects/grafana.webp" width="1000" height="625" alt="graf.nixnet.dev, the public observability view of the lab" loading="lazy"></a>
             <div class="lab__body">
-              <h4>The NixNet lab</h4>
+              <h4>NixNet lab</h4>
               <p class="tag">Sixteen machines, zero open ports at home</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Virtualization, zero-trust networking and full observability (metrics, logs, traces and profiles), run like production</dd></div>
-                <div><dt>Compute</dt><dd>Proxmox VE on hex, carved into 36 VMs and containers, with Proxmox Backup Server</dd></div>
-                <div><dt>Network</dt><dd>Tailscale for everything private. Public traffic leaves through a Cloudflare Tunnel</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Virtualization and zero-trust networking</dd></div>
+                <div><dt>Compute</dt><dd>36 VMs and containers on Proxmox VE</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://graf.nixnet.dev/">graf.nixnet.dev</a></dd></div>
               </dl>
             </div>
             <div class="lab__table">
               <table>
-                <caption>How the lab is watched</caption>
+                <caption>Lab monitoring</caption>
                 <thead><tr><th scope="col">Layer</th><th scope="col">What runs</th><th scope="col">Scale</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Metrics</th><td>Prometheus, fed by Grafana Alloy on Linux and macOS</td><td>60k series</td></tr>
-                  <tr><th scope="row">Logs</th><td>Loki, from journald and macOS logs</td><td>Linux and macOS</td></tr>
+                  <tr><th scope="row">Metrics</th><td>Prometheus and Grafana Alloy</td><td>60k series</td></tr>
+                  <tr><th scope="row">Logs</th><td>Loki</td><td>Linux and macOS</td></tr>
                   <tr><th scope="row">Traces and profiles</th><td>Tempo and Pyroscope</td><td>Always on</td></tr>
                   <tr><th scope="row">Alerts</th><td>Alertmanager and blackbox probes</td><td>14 SLO rules</td></tr>
-                  <tr><th scope="row">Public view</th><td>A sanitizer strips IPs, clients and secrets before anything leaves</td><td>graf.nixnet.dev</td></tr>
+                  <tr><th scope="row">Public view</th><td>Removes IPs, clients and secrets</td><td>graf.nixnet.dev</td></tr>
                 </tbody>
               </table>
             </div>
@@ -309,15 +296,13 @@
           <article class="entry">
             <div class="entry__head">
               <h4>My Own Data Center</h4>
-              <p class="tag">Co-founder</p>
+              <p class="tag">Open source</p>
             </div>
             <div class="entry__body">
-              <p>Open source software that turns a Linux desktop into a self-hosted server. One web interface for apps, storage, virtual machines, files and the desktop, and now Linux, Windows and macOS computers joined into one fleet.</p>
+              <p>Turn a Linux desktop into a server.</p>
               <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>A self-hosted infrastructure platform: apps, storage, virtual machines and a fleet of Linux, Windows and macOS computers, managed from one web interface</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Fleet management across Linux, Windows and macOS</dd></div>
                 <div><dt>Status</dt><dd>Alpha, build 0.9.164</dd></div>
-                <div><dt>Clients</dt><dd>Web, plus a phone and tablet UI</dd></div>
-                <div><dt>My role</dt><dd>Co-founder, creator and developer</dd></div>
                 <div><dt>Site</dt><dd><a class="domain" href="https://myowndatacenter.com/">myowndatacenter.com</a></dd></div>
               </dl>
             </div>
@@ -325,13 +310,13 @@
           </article>
 
           <div class="repos">
-            <h4 class="related__h">Open source for operators</h4>
+            <h4 class="related__h">Infrastructure tools</h4>
             <table>
               <thead><tr><th scope="col">Repo</th><th scope="col">What it does</th><th scope="col">Underneath</th><th scope="col">Stack</th><th scope="col">Stars</th></tr></thead>
               <tbody>
-                <tr><th scope="row"><a href="https://github.com/nixfred/imprint">imprint</a></th><td>Copies one machine’s full setup onto another</td><td class="under">Reproducible environments</td><td>Python</td><td class="num">45</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/Glide">Glide</a></th><td>One mouse and keyboard across every computer on the network</td><td class="under">Low-latency networking</td><td>Rust</td><td class="num">19</td></tr>
-                <tr><th scope="row"><a href="https://github.com/nixfred/vm2lxc">vm2lxc</a></th><td>Converts a virtual machine into a lighter container, with one-command undo</td><td class="under">Safe infrastructure migration</td><td>Shell</td><td class="num">4</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/imprint">imprint</a></th><td>Copies a machine’s setup</td><td class="under">Reproducible environments</td><td>Python</td><td class="num">45</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/Glide">Glide</a></th><td>Shares one keyboard and mouse across computers</td><td class="under">Low-latency networking</td><td>Rust</td><td class="num">19</td></tr>
+                <tr><th scope="row"><a href="https://github.com/nixfred/vm2lxc">vm2lxc</a></th><td>Converts VMs to containers</td><td class="under">Reversible migration</td><td>Shell</td><td class="num">4</td></tr>
               </tbody>
             </table>
           </div>
@@ -339,11 +324,11 @@
 
         <!-- Earlier work, kept small -->
         <div class="related related--earlier" id="guides">
-          <h3 class="related__h">Field guides to AI infrastructure, written for the people who sell and run it</h3>
+          <h3 class="related__h">AI infrastructure guides</h3>
             <ul class="rel" role="list">
-              <li><a href="https://ddnfg.com/"><span class="rel__thumb"><img src="assets/projects/ddn-fg.jpg" width="120" height="75" alt="" loading="lazy" decoding="async"></span><span class="rel__main"><span class="rel__title">DDN Field Guide</span><span class="rel__line">The AI data path from ingest to training, checkpoints, RAG and inference, with 105 cited primary sources, an assistant and an MCP server.</span><span class="rel__host">ddnfg.com</span></span></a></li>
-              <li><a href="https://nebius.nixfred.com/fg/"><span class="rel__thumb"><img src="assets/projects/nebius-fg.jpg" width="120" height="75" alt="" loading="lazy" decoding="async"></span><span class="rel__main"><span class="rel__title">Nebius Field Guide</span><span class="rel__line">GPU cloud sizing, vLLM tuning and token economics, built on a real H200 deployment.</span><span class="rel__host">nebius.nixfred.com</span></span></a></li>
-              <li><a href="https://calc.nixfred.com/"><span class="rel__thumb"><img src="assets/media/calc.webp" width="120" height="75" alt="" loading="lazy" decoding="async"></span><span class="rel__main"><span class="rel__title">TokenOps</span><span class="rel__line">A calculator for where AI workloads should run and what each token costs. Every number shows its math.</span><span class="rel__host">calc.nixfred.com</span></span></a></li>
+              <li><a href="https://ddnfg.com/"><span class="rel__thumb"><img src="assets/projects/ddn-fg.jpg" width="120" height="75" alt="" loading="lazy" decoding="async"></span><span class="rel__main"><span class="rel__title">DDN Field Guide</span><span class="rel__line">AI data pipelines, 105 primary sources.</span><span class="rel__host">ddnfg.com</span></span></a></li>
+              <li><a href="https://nebius.nixfred.com/fg/"><span class="rel__thumb"><img src="assets/projects/nebius-fg.jpg" width="120" height="75" alt="" loading="lazy" decoding="async"></span><span class="rel__main"><span class="rel__title">Nebius Field Guide</span><span class="rel__line">GPU sizing and vLLM tuning.</span><span class="rel__host">nebius.nixfred.com</span></span></a></li>
+              <li><a href="https://calc.nixfred.com/"><span class="rel__thumb"><img src="assets/media/calc.webp" width="120" height="75" alt="" loading="lazy" decoding="async"></span><span class="rel__main"><span class="rel__title">TokenOps</span><span class="rel__line">Calculate cost per token.</span><span class="rel__host">calc.nixfred.com</span></span></a></li>
             </ul>
         </div>
       </div>
@@ -354,7 +339,7 @@
       <div class="wrap">
         <header class="split-head">
           <h2 id="os-h">Open source</h2>
-          <p class="split-head__lede">Most of what I build is MIT licensed and public. Much of it is for <a href="https://omarchy.org/">Omarchy</a>, DHH’s open source Linux desktop built on Arch and Hyprland, where I’m part of the Omarchy Maestros team.</p>
+          <p class="split-head__lede">Most of it is MIT licensed, and much of it is for <a href="https://omarchy.org/">Omarchy</a>, DHH’s open source Linux desktop. I’m on its Maestros team.</p>
         </header>
 
         <article class="entry">
@@ -363,17 +348,16 @@
             <p class="tag">iMessage on Linux</p>
           </div>
           <div class="entry__body">
-            <p>Read and send iMessage from a Linux desktop. Your Mac stays on as the gateway; Blip talks to it over one SSH socket and leaves no message text on disk.</p>
+            <p>Send and receive messages through your Mac. Blip saves no message text to disk.</p>
             <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Secure systems integration: bridging a closed Apple service to Linux without private APIs, by finding that macOS’s SSH service keeps permissions that scheduled jobs lose</dd></div>
-              <div><dt>How</dt><dd>No private APIs, no server, no telemetry. Messages land in about two seconds</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>macOS integration over SSH</dd></div>
               <div><dt>GitHub</dt><dd><a href="https://github.com/nixfred/blip"><span class="num">217</span> stars, <span class="num">40</span> contributors</a>, MIT</dd></div>
               <div><dt>Site</dt><dd><a class="domain" href="https://blip.technology/">blip.technology</a></dd></div>
             </dl>
           </div>
           <a class="shot entry__shot" href="https://blip.technology/"><img src="assets/projects/blip.webp" width="1000" height="625" alt="Blip window with a conversation and pinned contacts, demo data" loading="lazy"></a>
           <div class="entry__voices">
-            <h4 class="entry__voices-h">What people say about it</h4>
+            <h4 class="entry__voices-h">What people say</h4>
             <ul class="voices voices--entry" role="list">
             <li><figure class="quote"><blockquote><p>“…finding blip was one of those click moments for me over the past few months, where it really sunk in that we can just fix everything.”</p></blockquote><figcaption class="said"><img src="assets/voices/MichaelH_rley.jpg" width="40" height="40" alt="" loading="lazy"><span><a href="https://x.com/MichaelH_rley/status/2109721208220745892">Michael C Hurley</a> <span class="said__handle">@MichaelH_rley, on X</span></span></figcaption></figure></li>
             <li><figure class="quote"><blockquote><p>“…@NixFred for making Blip. Such a clutch tool on my Omarchy machine.”</p></blockquote><figcaption class="said"><img src="assets/voices/joelga.jpg" width="40" height="40" alt="" loading="lazy"><span><a href="https://x.com/joelga/status/2111856582145265887">Joel Gaff, Jr.</a> <span class="said__handle">@joelga, on X</span></span></figcaption></figure></li>
@@ -390,17 +374,16 @@
             <p class="tag">7th of 100 in Omarchy Plugin Contest #2</p>
           </div>
           <div class="entry__body">
-            <p>Your wallpaper becomes a live desk for every AI agent on the machine: Claude Code, Codex, Cursor, Gemini, Ollama and more, detected with nothing to configure. Click a card to jump to its terminal. Usage limits and token burn sit right beside them.</p>
+            <p>Infomarchy shows running AI agents on your wallpaper. Click one to open its terminal.</p>
             <dl class="spec">
-                <div class="spec__under"><dt>Underneath</dt><dd>Observability for AI agents: spots every running agent from the process table with no hooks, and tracks rate limits and token use per provider</dd></div>
+                <div class="spec__under"><dt>Underneath</dt><dd>Process detection and token tracking</dd></div>
               <div><dt>Result</dt><dd><a href="https://x.com/omarchy/status/2126403652361523630">Announced by the official Omarchy account</a>, Nov 27, 2026</dd></div>
-              <div><dt>GitHub</dt><dd><a href="https://github.com/nixfred/infomarchy"><span class="num">150</span> stars, <span class="num">16</span> contributors</a>, MIT</dd></div>
-              <div><dt>Site</dt><dd><a class="domain" href="https://infomarchy.io/">infomarchy.io</a></dd></div>
+              <div><dt>Links</dt><dd><a href="https://github.com/nixfred/infomarchy"><span class="num">150</span> stars, <span class="num">16</span> contributors</a>, <a class="domain" href="https://infomarchy.io/">infomarchy.io</a></dd></div>
             </dl>
           </div>
           <a class="shot entry__shot" href="https://infomarchy.io/"><img src="assets/projects/infomarchy.webp" width="1000" height="625" alt="Infomarchy on a desktop, demo data" loading="lazy"></a>
           <div class="entry__voices">
-            <h4 class="entry__voices-h">What people say about it</h4>
+            <h4 class="entry__voices-h">What people say</h4>
             <ul class="voices voices--entry" role="list">
             <li><figure class="quote"><blockquote><p>“I use the Infomarchy plugin from @NixFred to visualize my bots (and he PR'd my collapsed mode contribution ...)”</p></blockquote><figcaption class="said"><img src="assets/voices/jttraino.jpg" width="40" height="40" alt="" loading="lazy"><span><a href="https://x.com/jttraino/status/2108604386481971253">John Trainor</a> <span class="said__handle">@jttraino, contributor, on X</span></span></figcaption></figure></li>
             <li><figure class="quote"><blockquote><p>“I'm still using 5 or 6 harnesses like a crazy person, before Infomarchy a reboot was a nightmare and now i just click back into anything and everything!”</p></blockquote><figcaption class="said"><img src="assets/voices/gh_TechLuddite.jpg" width="40" height="40" alt="" loading="lazy"><span><a href="https://x.com/gh_TechLuddite/status/2108092026965410196">TechLuddite</a> <span class="said__handle">@gh_TechLuddite, on X</span></span></figcaption></figure></li>
@@ -412,16 +395,14 @@
         <article class="entry">
           <div class="entry__head">
             <h3>Custom dial firmware</h3>
-            <p class="tag">For the Autonomous Harness dial</p>
+            <p class="tag">Autonomous Harness</p>
           </div>
           <div class="entry__body">
-            <p>The Harness dial from Autonomous is a round touch screen that sits beside the keyboard and shows what every AI agent is doing. It is open hardware, so I write my own firmware for it: a hold-anywhere hub, a dial that tells you which agent needs you next, and new graphics for the whole fleet. I build it, flash it over USB and keep it in step with upstream.</p>
+            <p>The Harness dial from Autonomous is a round screen that shows what each AI agent is doing. I write my own firmware for it, so it shows which agent needs you next.</p>
             <dl class="spec">
-              <div class="spec__under"><dt>Underneath</dt><dd>Embedded development: ESP-IDF firmware for an ESP32-S3 with a 466 × 466 round AMOLED, touch and microphones</dd></div>
-              <div><dt>Firmware</dt><dd>A radial hub for sessions, plans, machines, swarms and the inbox, urgent ones first. The centre suggests what needs you next, and after you answer it moves to the next waiting agent. A ring and arc renderer draws agent state, spend and panic</dd></div>
-              <div><dt>Releases</dt><dd>0.0.86-nixfred.4 to .12, each merged with upstream; the latest sync brought in 251 commits</dd></div>
-              <div><dt>Host side</dt><dd>A gate that asks before destructive commands, per-agent spend caps and one stop for every agent. Larry also lives in Autonomous’s lamp, through a bar widget I wrote</dd></div>
-              <div><dt>GitHub</dt><dd><a href="https://github.com/nixfred/openharness">openharness</a> (fork, branch nixfred/main) and <a href="https://github.com/nixfred/larrylamp.omarchy">larrylamp.omarchy</a>, MIT</dd></div>
+              <div class="spec__under"><dt>Underneath</dt><dd>ESP-IDF firmware for the ESP32-S3</dd></div>
+              <div><dt>Latest sync</dt><dd>251 upstream commits</dd></div>
+              <div><dt>GitHub</dt><dd><a href="https://github.com/nixfred/openharness">openharness</a> (fork) and <a href="https://github.com/nixfred/larrylamp.omarchy">larrylamp.omarchy</a>, MIT</dd></div>
             </dl>
           </div>
           <a class="shot entry__shot" href="https://github.com/nixfred/openharness"><img src="assets/projects/harness-dial.jpg" width="1000" height="625" alt="The round Harness dial beside a keyboard, showing 8 agents. Image from the OpenHarness project" loading="lazy"></a>
@@ -430,47 +411,47 @@
         <div class="builds-wrap">
           <header class="builds__head">
             <h3>More on GitHub</h3>
-            <p>Smaller builds, each a complete example of a bigger skill.</p>
+            <p>I also work on speech and computer vision.</p>
           </header>
           <ul class="builds" role="list">
           <li>
-            <h4>GPU cloud, end to end</h4>
-            <p class="build__what">A full build on Nebius AI Cloud: Kubernetes on NVIDIA H200 GPUs, set up with OpenTofu, vLLM benchmarked at 1,505 tokens per second, and a four-layer guardrail that caps spend at $100.</p>
-            <p class="build__under">GPU infrastructure, inference benchmarking and cost control</p>
+            <h4>Nebius GPU cloud</h4>
+            <p class="build__what">I benchmarked vLLM at 1,505 tokens per second on H200 GPUs.</p>
+            <p class="build__under">GPU benchmarking and cost control</p>
             <p class="build__meta"><a class="domain" href="https://github.com/nixfred/nebius.customer-zero">nebius.customer-zero</a> <span>JavaScript</span> <a class="domain" href="https://nebius.nixfred.com/">nebius.nixfred.com</a></p>
           </li>
           <li>
-            <h4>A desk that knows his face</h4>
-            <p class="build__what">A Jetson Orin Nano watches a webcam, recognizes him and unlocks the computer through an SSH key that can do exactly one thing.</p>
-            <p class="build__under">Computer vision at the edge, with OpenCV</p>
+            <h4>Face unlock</h4>
+            <p class="build__what">A Jetson Orin Nano recognizes me and unlocks my computer.</p>
+            <p class="build__under">Computer vision with OpenCV</p>
             <p class="build__meta"><a class="domain" href="https://github.com/nixfred/webcam.face.unlock">webcam.face.unlock</a> <span>Python</span></p>
           </li>
           <li>
-            <h4>Record the day, keep the words</h4>
-            <p class="build__what">Audio from a pocket recorder is transcribed with Whisper on his own hardware, then shredded. Claude writes a summary each night.</p>
-            <p class="build__under">A private speech-to-text pipeline</p>
+            <h4>Voice notes</h4>
+            <p class="build__what">Whisper transcribes my recordings locally.</p>
+            <p class="build__under">Private speech-to-text pipeline</p>
             <p class="build__meta"><a class="domain" href="https://github.com/nixfred/blackbox-voice">blackbox-voice</a> <span>Shell</span></p>
           </li>
           <li>
-            <h4>A doctor for the desktop</h4>
-            <p class="build__what">Runs plain health checks on the machine, explains what it found, and hands any fix to your own AI coding agent.</p>
-            <p class="build__under">Self-healing diagnostics</p>
+            <h4>Desktop checks</h4>
+            <p class="build__what">It flags problems for your coding agent to fix.</p>
+            <p class="build__under">System diagnostics</p>
             <p class="build__meta"><a class="domain" href="https://github.com/nixfred/omarchy-doctor">omarchy-doctor</a> <span>Python</span> <span><b class="num">15</b> stars</span></p>
           </li>
           <li>
-            <h4>Health data you own</h4>
-            <p class="build__what">Turns an Apple Health export into 13+ charts, recovery scores, sleep prediction and early illness warnings, in one self-hosted container.</p>
-            <p class="build__under">A data pipeline and analytics</p>
+            <h4>Health dashboard</h4>
+            <p class="build__what">I turn Apple Health exports into 13+ charts.</p>
+            <p class="build__under">Self-hosted data analysis</p>
             <p class="build__meta"><a class="domain" href="https://github.com/nixfred/apple-health-dashboard">apple-health-dashboard</a> <span>HTML</span> <span><b class="num">19</b> stars</span></p>
           </li>
           <li>
-            <h4>An AI at a Commodore 64</h4>
-            <p class="build__what">A real Commodore 64 running on Linux, each machine saved as a single file, with an AI agent at the keyboard.</p>
-            <p class="build__under">Agents operating legacy systems</p>
+            <h4>Commodore 64</h4>
+            <p class="build__what">An AI agent operates a Commodore 64 running on Linux.</p>
+            <p class="build__under">Automating legacy systems</p>
             <p class="build__meta"><a class="domain" href="https://github.com/nixfred/nix64">nix64</a> <span>TypeScript</span></p>
           </li>
           </ul>
-          <p class="meta meta--links"><a href="https://github.com/nixfred?tab=repositories&amp;type=source">All 137 repos on GitHub</a> <a href="https://omarchy.nixfred.com/">Every Omarchy plugin, with previews</a></p>
+          <p class="meta meta--links"><a href="https://github.com/nixfred?tab=repositories&amp;type=source">137 repos</a> <a href="https://omarchy.nixfred.com/">Omarchy plugins</a></p>
         </div>
       </div>
     </section>
@@ -481,24 +462,24 @@
       <div class="wrap">
         <header class="split-head">
           <h2 id="speak-h">Community</h2>
-          <p class="split-head__lede">I host a weekly show for people building on Linux and AI, and I go on other people’s shows to talk about it.</p>
+          <p class="split-head__lede">I host a weekly show about Linux and AI.</p>
         </header>
 
         <div class="air">
           <article class="club">
             <h3>Sunday Builders Club</h3>
-            <p class="tag">Weekly X Space for Omarchy builders</p>
-            <p class="club__text">Builders take the mic and show what they’re making. Co-hosted with Wes (<a href="https://x.com/ncfrontiersman">@ncfrontiersman</a>), every Sunday at 3 PM ET, live on X. Every episode gets a summary and a full transcript.</p>
+            <p class="tag">Omarchy demos on X</p>
+            <p class="club__text">Join Wes (<a href="https://x.com/ncfrontiersman">@ncfrontiersman</a>) and me Sundays at 3 PM ET.</p>
             <ul class="stats" role="list">
               <li><b>13</b> <span>episodes since Sept 13, 2026</span></li>
               <li><b>19.7</b> <span>hours on air</span></li>
               <li><b>54</b> <span>builders on stage</span></li>
               <li><b>238</b> <span>weekly listeners</span></li>
             </ul>
-            <p class="footnote">Numbers as of Dec 7, 2026.</p>
+            <p class="footnote">As of Dec 7, 2026.</p>
             <p class="meta meta--links">
               <a class="domain" href="https://spaces.nixfred.com/">spaces.nixfred.com</a>
-              <a href="https://omarchy.builders/">omarchy.builders: interviews with 29 builders in 11 countries</a>
+              <a href="https://omarchy.builders/">Interviews with 29 builders in 11 countries</a>
             </p>
             <figure class="quote quote--club"><blockquote><p>“... read the post @nixfred wrote about the interview he did with me last week. ... I couldn't be more happy about it! Thanks, Fred.”</p></blockquote><figcaption class="said"><img src="assets/voices/omarchyftrou.jpg" width="40" height="40" alt="" loading="lazy"><span><a href="https://x.com/omarchyftrou/status/2114681994143834557">Katherine Prawl</a> <span class="said__handle">@omarchyftrou, on X</span></span></figcaption></figure>
           </article>
@@ -506,10 +487,10 @@
           <article class="pod">
             <h3>Recent</h3>
             <ol class="log" role="list">
-              <li><time datetime="2026-12-06">Dec 6</time><span class="log__kind">Space</span><a href="https://spaces.nixfred.com/ep/13/">Ep. 13: The One Where Windows Looked at Omarchy</a></li>
-              <li><time>Nov 29</time><span class="log__kind">Guest</span><a href="https://youtu.be/p8S_cuv6Xh8">DTA Science Ep. 11: Your AI Can Do Way More</a></li>
-              <li><time datetime="2026-11-29">Nov 29</time><span class="log__kind">Space</span><a href="https://spaces.nixfred.com/ep/12/">Ep. 12: The One Where Larry Moved to Neon</a></li>
-              <li><time datetime="2026-11-22">Nov 22</time><span class="log__kind">Space</span><a href="https://spaces.nixfred.com/ep/11/">Ep. 11: The One Where X Lost the Tape</a></li>
+              <li><time datetime="2026-12-06">Dec 6</time><span class="log__kind">Space</span><a href="https://spaces.nixfred.com/ep/13/">Ep. 13: Windows Looked at Omarchy</a></li>
+              <li><time>Nov 29</time><span class="log__kind">Guest</span><a href="https://youtu.be/p8S_cuv6Xh8">DTA Science Ep. 11</a></li>
+              <li><time datetime="2026-11-29">Nov 29</time><span class="log__kind">Space</span><a href="https://spaces.nixfred.com/ep/12/">Ep. 12: Larry Moved to Neon</a></li>
+              <li><time datetime="2026-11-22">Nov 22</time><span class="log__kind">Space</span><a href="https://spaces.nixfred.com/ep/11/">Ep. 11: X Lost the Tape</a></li>
               <li><time>Nov 16</time><span class="log__kind">Guest</span><a href="https://www.youtube.com/watch?v=OVe4C4rtJU8">Pingback Podcast Ep. 7</a></li>
             </ol>
           </article>
@@ -520,7 +501,7 @@
             <span class="shot"><img src="assets/podcasts/dta-ep11.jpg" width="1280" height="720" alt="" loading="lazy"></span>
             <span class="video__kind">Guest</span>
             <span class="video__title">DTA Science Ep. 11</span>
-            <span class="video__sub">Your AI Can Do Way More, with Fred Nix</span>
+            <span class="video__sub">Your AI Can Do Way More</span>
             <span class="video__meta">Nov 29, 73 min.</span>
           </a>
           <a class="video" href="https://www.youtube.com/watch?v=OVe4C4rtJU8">
@@ -530,7 +511,7 @@
             <span class="video__meta">Nov 16, 86 min.</span>
           </a>
         </div>
-        <p class="ask">Want me on your show or stage? <a href="https://calendly.com/nixfred">Book a call</a></p>
+        <p class="ask">Need a guest? <a href="https://calendly.com/nixfred">Book a call</a></p>
       </div>
     </section>
 
@@ -539,13 +520,13 @@
       <div class="wrap">
         <header class="split-head">
           <h2 id="hire-h">Hiring?</h2>
-          <p class="split-head__lede">I’m between roles and open to the right one: building AI systems, helping teams put them to work, or growing the community around them. I bring thirty years of enterprise infrastructure, a working software factory and a community that shows up on Sundays. I also run <a href="https://asknix.io/">NixNet AI Consulting</a>: fixed-price AI consulting, private AI setups and independent AI and ROI audits.</p>
+          <p class="split-head__lede">I’m open to new AI roles and also run <a href="https://asknix.io/">NixNet AI Consulting</a>.</p>
         </header>
         <p class="hire__cta">
-          <a class="cta cta--main" href="https://nixfred.com/resume/">Read the resume</a>
+          <a class="cta cta--main" href="https://nixfred.com/resume/">Resume</a>
           <a class="cta" href="https://calendly.com/nixfred">Book a call</a>
           <a href="https://cv.nixfred.com/">CV</a>
-          <a href="https://nixfred.com/nextstep/">Next Job, building in public</a>
+          <a href="https://nixfred.com/nextstep/">Next Job</a>
         </p>
       </div>
     </section>
@@ -554,7 +535,7 @@
     <section class="section section--more" aria-labelledby="more-h">
       <div class="wrap more">
         <h2 id="more-h"><a href="sites/">All 83 live sites</a></h2>
-        <p>Labs, security demos, field guides, games and the personal stuff, searchable in one index.</p>
+        <p>Search the full catalog.</p>
         <ul class="reel__track" role="list" aria-hidden="true">
           <li><img src="assets/media/dad.webp" width="840" height="525" alt="" decoding="async"></li>
           <li><img src="assets/media/god.webp" width="840" height="525" alt="" decoding="async"></li>
@@ -578,11 +559,11 @@
   <footer class="foot">
     <div class="wrap foot__inner">
       <a class="foot__brand" href="./" aria-label="nixfred, home"><img src="assets/nixfred-logo.svg" width="124" height="48" alt=""></a>
-      <p>Fred Nix · Atlanta, GA</p>
+      <p>Fred Nix</p>
       <ul class="foot__links">
         <li><a href="https://nixfred.com/resume/">Resume</a></li>
         <li><a href="https://calendly.com/nixfred">Book a call</a></li>
-        <li><a href="mailto:frednix@gmail.com">frednix@gmail.com</a></li>
+        <li><a href="mailto:frednix@gmail.com">Email</a></li>
         <li><a href="https://github.com/nixfred">GitHub</a></li>
         <li><a href="https://x.com/nixfred">X</a></li>
         <li><a href="https://www.youtube.com/@nixfred">YouTube</a></li>
