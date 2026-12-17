@@ -532,17 +532,9 @@ a.shot:hover img, .video:hover .shot img { transform: scale(1.025); }
 .slide__sub { margin-top: clamp(1.5rem, 4vh, 2.5rem); }
 .slide .lede { color: #f4f7f5; }
 
-/* Centred title slide: the whole group sits in the middle of the first screen. */
-.slide__inner { justify-content: center; align-items: center; text-align: center; }
+/* The slide's content is one group, centred vertically in the first screen
+   and left aligned. */
+.slide__inner { justify-content: center; }
 .slide__main { margin-block: 0; padding-block: 0; }
-.slide .lede { margin-inline: auto; max-width: 15em; }
-.slide__sub { margin-inline: auto; }
-.slide__foot { flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; margin-top: clamp(2rem, 5vh, 3.5rem); padding-top: 0; border-top: 0; }
-.slide .who { text-align: left; }
-.slide .reach { justify-items: center; }
-.slide .reach__links { justify-content: center; }
-@media (max-width: 720px) {
-  .slide__foot { align-items: center; }
-  .slide .reach { justify-items: center; }
-  .slide .reach__links { justify-content: center; }
-}
+.slide__foot { margin-top: clamp(2.5rem, 7vh, 4.5rem); }
+.intro--full.slide { padding-block: clamp(1.5rem, 4vh, 3rem); }
