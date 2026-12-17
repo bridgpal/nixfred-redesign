@@ -574,3 +574,11 @@ a.shot:hover img, .video:hover .shot img { transform: scale(1.025); }
 .builds-wrap .meta--links { margin-top: 1.75rem; }
 @media (max-width: 1040px) { .builds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .builds { grid-template-columns: minmax(0, 1fr); } }
+
+/* Quotes sit under the project they are about */
+.entry__voices { grid-column: 4 / -1; margin-top: clamp(1.75rem, 3vw, 2.5rem); padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.entry__voices-h { font: italic 500 1rem/1.3 var(--display); color: var(--teal); margin-bottom: 1.25rem; }
+.voices--entry { columns: 3 15rem; }
+.voices--entry .quote blockquote p { font-size: 1.02rem; }
+.quote--club { margin-top: 1.75rem; }
+@media (max-width: 1040px) { .entry__voices { grid-column: 1 / -1; } }
