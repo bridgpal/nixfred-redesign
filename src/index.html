@@ -407,16 +407,17 @@
 
         <article class="entry">
           <div class="entry__head">
-            <h3>A body for the agents</h3>
-            <p class="tag">Autonomous hardware</p>
+            <h3>Custom dial firmware</h3>
+            <p class="tag">For the Autonomous Harness dial</p>
           </div>
           <div class="entry__body">
-            <p>Autonomous builds two devices for working with AI agents: the Harness dial, a round touch screen beside the keyboard that shows what every agent is doing, and a desk lamp with servos, a voice and an LED ring. I run my own fork of their open source Harness, with my own firmware build on the dial. Larry lives in the lamp.</p>
+            <p>The Harness dial from Autonomous is a round touch screen that sits beside the keyboard and shows what every AI agent is doing. It is open hardware, so I write my own firmware for it: a hold-anywhere hub, a dial that tells you which agent needs you next, and new graphics for the whole fleet. I build it, flash it over USB and keep it in step with upstream.</p>
             <dl class="spec">
-              <div class="spec__under"><dt>Underneath</dt><dd>Embedded firmware and physical interfaces for agents: an ESP32-S3 touch display flashed over USB, plus the safety controls a fleet of agents needs</dd></div>
-              <div><dt>What I added</dt><dd>A hub menu on the dial, a clear state for every agent, a gate that asks before destructive commands, per-agent spend caps, one stop for every agent, and an alarm when two agents touch the same branch</dd></div>
-              <div><dt>Upkeep</dt><dd>One sync merged 251 upstream commits and resolved 16 conflicts, keeping both sides</dd></div>
-              <div><dt>GitHub</dt><dd><a href="https://github.com/nixfred/openharness">openharness</a> (fork) and <a href="https://github.com/nixfred/larrylamp.omarchy">larrylamp.omarchy</a>, MIT</dd></div>
+              <div class="spec__under"><dt>Underneath</dt><dd>Embedded development: ESP-IDF firmware for an ESP32-S3 with a 466 × 466 round AMOLED, touch and microphones</dd></div>
+              <div><dt>Firmware</dt><dd>A radial hub for sessions, plans, machines, swarms and the inbox, urgent ones first. The centre suggests what needs you next, and after you answer it moves to the next waiting agent. A ring and arc renderer draws agent state, spend and panic</dd></div>
+              <div><dt>Releases</dt><dd>0.0.86-nixfred.4 to .12, each merged with upstream; the latest sync brought in 251 commits</dd></div>
+              <div><dt>Host side</dt><dd>A gate that asks before destructive commands, per-agent spend caps and one stop for every agent. Larry also lives in Autonomous’s lamp, through a bar widget I wrote</dd></div>
+              <div><dt>GitHub</dt><dd><a href="https://github.com/nixfred/openharness">openharness</a> (fork, branch nixfred/main) and <a href="https://github.com/nixfred/larrylamp.omarchy">larrylamp.omarchy</a>, MIT</dd></div>
             </dl>
           </div>
           <a class="shot entry__shot" href="https://github.com/nixfred/openharness"><img src="assets/projects/harness-dial.jpg" width="1000" height="625" alt="The round Harness dial beside a keyboard, showing 8 agents. Image from the OpenHarness project" loading="lazy"></a>
