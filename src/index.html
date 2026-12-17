@@ -66,7 +66,7 @@
   </header>
 
   <main>
-    <section class="intro" aria-labelledby="name">
+    <section class="intro intro--full" aria-labelledby="name">
       <div class="wrap">
         <div class="who">
           <img class="who__face" src="assets/fred-avatar.webp" width="72" height="72" alt="Portrait of Fred Nix">
@@ -526,5 +526,12 @@
       </ul>
     </div>
   </footer>
+  <script>
+  (() => {
+    const top = document.querySelector('.top');
+    const set = () => document.documentElement.style.setProperty('--top-h', top.offsetHeight + 'px');
+    set(); addEventListener('resize', set);
+  })();
+  </script>
 </body>
 </html>
