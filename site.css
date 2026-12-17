@@ -539,3 +539,4 @@ a.shot:hover img, .video:hover .shot img { transform: scale(1.025); }
 .slide__foot { margin-top: clamp(2.5rem, 7vh, 4.5rem); }
 .intro--full.slide { padding-block: clamp(1.5rem, 4vh, 3rem); }
 .related--earlier { margin-top: clamp(3.5rem, 7vw, 6rem); }
+.slide .who__face { border-radius: 50%; }
